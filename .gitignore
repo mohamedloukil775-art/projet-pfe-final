@@ -1,6 +1,15 @@
-﻿# Garder seulement flutter_application_1 et start_app.bat
-*
-!flutter_application_1/
-!flutter_application_1/**
-!start_app.bat
-!.gitignore
+# Flutter build (très lourd - exclure)
+flutter_application_1/build/
+flutter_application_1/.dart_tool/
+flutter_application_1/.flutter-plugins
+flutter_application_1/.flutter-plugins-dependencies
+flutter_application_1/.packages
+
+# .NET Backend build
+flutter_application_1/backend/bin/
+flutter_application_1/backend/obj/
+
+# Outils
+.claude/
+serve.py
+*.user
